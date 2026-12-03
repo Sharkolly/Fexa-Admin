@@ -1,0 +1,263 @@
+export const categories = [
+  {
+    name: "Electronics",
+    slug: "electronics",
+    brands: [
+      "Apple",
+      "Samsung",
+      "Xiaomi",
+      "Tecno",
+      "Infinix",
+      "HP",
+      "Dell",
+      "Lenovo",
+      "Sony",
+      "LG",
+    ],
+    subCategories: [
+      { name: "Phones", slug: "phones" },
+      { name: "Laptops", slug: "laptops" },
+      { name: "Tablets", slug: "tablets" },
+      { name: "Desktop Computers", slug: "desktop-computers" },
+      { name: "Monitors", slug: "monitors" },
+      { name: "Printers", slug: "printers" },
+      { name: "Cameras", slug: "cameras" },
+      { name: "Televisions", slug: "televisions" },
+      { name: "Headphones", slug: "headphones" },
+      { name: "Speakers", slug: "speakers" },
+      { name: "Smart Watches", slug: "smart-watches" },
+      { name: "Accessories", slug: "accessories" },
+    ],
+  },
+
+  {
+    name: "Fashion",
+    slug: "fashion",
+    brands: [
+      "Nike",
+      "Adidas",
+      "Puma",
+      "Zara",
+      "H&M",
+      "Gucci",
+      "Louis Vuitton",
+      "Calvin Klein",
+    ],
+    subCategories: [
+      { name: "Men's Clothing", slug: "mens-clothing" },
+      { name: "Women's Clothing", slug: "womens-clothing" },
+      { name: "Kids Clothing", slug: "kids-clothing" },
+      { name: "Shoes", slug: "shoes" },
+      { name: "Bags", slug: "bags" },
+      { name: "Watches", slug: "watches" },
+      { name: "Jewelry", slug: "jewelry" },
+      { name: "Sunglasses", slug: "sunglasses" },
+      { name: "Sportswear", slug: "sportswear" },
+      { name: "Traditional Wear", slug: "traditional-wear" },
+    ],
+  },
+
+  {
+    name: "Beauty & Health",
+    slug: "beauty-health",
+    brands: [
+      "Nivea",
+      "Dove",
+      "L'Oreal",
+      "Maybelline",
+      "Neutrogena",
+      "MAC",
+      "Fenty Beauty",
+      "The Ordinary",
+    ],
+    subCategories: [
+      { name: "Skincare", slug: "skincare" },
+      { name: "Haircare", slug: "haircare" },
+      { name: "Makeup", slug: "makeup" },
+      { name: "Perfumes", slug: "perfumes" },
+      { name: "Personal Care", slug: "personal-care" },
+      { name: "Health Supplements", slug: "health-supplements" },
+      { name: "Oral Care", slug: "oral-care" },
+    ],
+  },
+
+  {
+    name: "Home & Kitchen",
+    slug: "home-kitchen",
+    brands: [
+      "Samsung",
+      "LG",
+      "Hisense",
+      "Panasonic",
+      "Scanfrost",
+      "Nexus",
+      "Binatone",
+    ],
+    subCategories: [
+      { name: "Furniture", slug: "furniture" },
+      { name: "Kitchen Appliances", slug: "kitchen-appliances" },
+      { name: "Cookware", slug: "cookware" },
+      { name: "Home Decor", slug: "home-decor" },
+      { name: "Bedding", slug: "bedding" },
+      { name: "Lighting", slug: "lighting" },
+      { name: "Storage", slug: "storage" },
+      { name: "Cleaning Supplies", slug: "cleaning-supplies" },
+    ],
+  },
+
+  {
+    name: "Automobile",
+    slug: "automobile",
+    brands: [
+      "Toyota",
+      "Honda",
+      "Lexus",
+      "Mercedes-Benz",
+      "BMW",
+      "Ford",
+      "Hyundai",
+      "Kia",
+      "Nissan",
+      "Volkswagen",
+    ],
+    subCategories: [
+      { name: "Cars", slug: "cars" },
+      { name: "Motorcycles", slug: "motorcycles" },
+      { name: "Car Parts", slug: "car-parts" },
+      { name: "Tyres", slug: "tyres" },
+      { name: "Car Electronics", slug: "car-electronics" },
+      { name: "Car Care", slug: "car-care" },
+      { name: "Accessories", slug: "auto-accessories" },
+    ],
+  },
+
+  {
+    name: "Sports & Outdoors",
+    slug: "sports-outdoors",
+    brand: [],
+    subCategories: [
+      { name: "Fitness Equipment", slug: "fitness-equipment" },
+      { name: "Football", slug: "football" },
+      { name: "Basketball", slug: "basketball" },
+      { name: "Cycling", slug: "cycling" },
+      { name: "Camping", slug: "camping" },
+      { name: "Swimming", slug: "swimming" },
+      { name: "Outdoor Gear", slug: "outdoor-gear" },
+    ],
+  },
+
+  {
+    name: "Books & Education",
+    slug: "books-education",
+    brand: [],
+    subCategories: [
+      { name: "Academic Books", slug: "academic-books" },
+      { name: "Novels", slug: "novels" },
+      { name: "Children Books", slug: "children-books" },
+      { name: "E-books", slug: "ebooks" },
+      { name: "Stationery", slug: "stationery" },
+    ],
+  },
+
+  {
+    name: "Baby Products",
+    slug: "baby-products",
+    brand: [],
+    subCategories: [
+      { name: "Baby Clothing", slug: "baby-clothing" },
+      { name: "Diapers", slug: "diapers" },
+      { name: "Baby Food", slug: "baby-food" },
+      { name: "Baby Toys", slug: "baby-toys" },
+      { name: "Baby Gear", slug: "baby-gear" },
+    ],
+  },
+
+  {
+    name: "Groceries",
+    slug: "groceries",
+    brand: [],
+    subCategories: [
+      { name: "Food Items", slug: "food-items" },
+      { name: "Beverages", slug: "beverages" },
+      { name: "Snacks", slug: "snacks" },
+      { name: "Cooking Ingredients", slug: "cooking-ingredients" },
+      { name: "Frozen Foods", slug: "frozen-foods" },
+    ],
+  },
+
+  {
+    name: "Pet Supplies",
+    slug: "pet-supplies",
+    brand: [],
+    subCategories: [
+      { name: "Dog Supplies", slug: "dog-supplies" },
+      { name: "Cat Supplies", slug: "cat-supplies" },
+      { name: "Pet Food", slug: "pet-food" },
+      { name: "Pet Toys", slug: "pet-toys" },
+      { name: "Pet Grooming", slug: "pet-grooming" },
+    ],
+  },
+
+  {
+    name: "Industrial & Tools",
+    slug: "industrial-tools",
+    brand: [],
+    subCategories: [
+      { name: "Power Tools", slug: "power-tools" },
+      { name: "Hand Tools", slug: "hand-tools" },
+      { name: "Safety Equipment", slug: "safety-equipment" },
+      { name: "Generators", slug: "generators" },
+      { name: "Electrical Supplies", slug: "electrical-supplies" },
+    ],
+  },
+
+  {
+    name: "Office Supplies",
+    slug: "office-supplies",
+    brand: [],
+    subCategories: [
+      { name: "Office Furniture", slug: "office-furniture" },
+      { name: "Stationery", slug: "office-stationery" },
+      { name: "Printers", slug: "office-printers" },
+      { name: "Office Electronics", slug: "office-electronics" },
+    ],
+  },
+
+  {
+    name: "Gaming",
+    slug: "gaming",
+    brand: [],
+    subCategories: [
+      { name: "PlayStation", slug: "playstation" },
+      { name: "Xbox", slug: "xbox" },
+      { name: "Nintendo", slug: "nintendo" },
+      { name: "Video Games", slug: "video-games" },
+      { name: "Gaming Accessories", slug: "gaming-accessories" },
+    ],
+  },
+
+  {
+    name: "Musical Instruments",
+    slug: "musical-instruments",
+    brand: [],
+    subCategories: [
+      { name: "Guitars", slug: "guitars" },
+      { name: "Keyboards", slug: "keyboards" },
+      { name: "Drums", slug: "drums" },
+      { name: "Microphones", slug: "microphones" },
+      { name: "Studio Equipment", slug: "studio-equipment" },
+    ],
+  },
+
+  {
+    name: "Arts & Crafts",
+    slug: "arts-crafts",
+    brand: [],
+    subCategories: [
+      { name: "Painting", slug: "painting" },
+      { name: "Drawing", slug: "drawing" },
+      { name: "Craft Materials", slug: "craft-materials" },
+      { name: "DIY Kits", slug: "diy-kits" },
+    ],
+  },
+];
