@@ -158,7 +158,7 @@ const SalesReport: React.FC = () => {
       {/* ================================================================== */}
       {/* 2. 8 METRIC SUMMARY CARDS (2 ROWS OF 4 ON DESKTOP)                 */}
       {/* ================================================================== */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <section className="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {summaryCards.map((card) => {
           const Icon = card.icon;
           return (

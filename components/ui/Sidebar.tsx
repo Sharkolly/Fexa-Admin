@@ -40,6 +40,7 @@ const ADMIN_NAV_ITEMS: MenuItem[] = [
     icon: LayoutDashboard,
     subItems: [
       { label: 'Overview', path: '/admin' },
+      { label: 'Summary Overview', path: '/admin/summary-overview' },
       { label: 'Sales & Analytics', path: '/admin/analytics' },
     ],
   },

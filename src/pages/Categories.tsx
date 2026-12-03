@@ -263,7 +263,7 @@ const CategoriesPage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-full bg-slate-50 text-slate-900 p-4 sm:p-2 space-y-6">
+    <div className="min-h-full bg-slate-50 text-slate-900 p-2 sm:p-2 space-y-6">
       {/* Page Title & Breadcrumb */}
       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
         <h1 className="text-xl font-bold text-slate-900">Categories</h1>
@@ -283,7 +283,7 @@ const CategoriesPage: React.FC = () => {
       </div>
 
       {/* 4 Summary Cards */}
-      <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <section className="grid grid-cols-2  sm:grid-cols-2 lg:grid-cols-4 gap-4">
         {summaryCards.map((card) => {
           const Icon = card.icon;
           return (
